@@ -11,6 +11,6 @@ Join us on: `play.stellaramc.net`
 | ----------------------------------------------------- | ------------------------------------------------------------ |
 | [Staff Team](./Staff-Team/Team-List.md)               | A list of our current Staff team & their responsibilities    |
 | [Beta Goals](./Beta-Stage-Goals/Beta-Goals.md)        | Our goals In mind for the Beta Stage                         |
-| [Space Plugin](./Space-Plugin/README.md)              | Documents related to the Space plugin                        |
-| [KingdomsX Plugin](./KingdomsX-Plugin/README.md)                  | Documents related to the KingdomsX plugin                    |
+| [Plugins](https://github.com/CaseThePillows/Stellara-Wiki/wiki/Plugin-Links) | Plugin Links for tutorials, commands etc.                       |
+
 
