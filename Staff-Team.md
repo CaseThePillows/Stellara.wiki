@@ -5,7 +5,7 @@
 
 | Role               | Discord        | In-Game           |
 | ------------------ | ----------     | -----------       |
-| Owner              | [Real]         | [``]              |
+| Owner              | [Real]         | [therealgs_]      |
 | Head Manager       | [Case]         | [CaseThePillows]  |
 | Staff Manager      | [Mariah]       | [cvriousity]      |
 | Head Admin         | [NONE]         | [NONE]            |
@@ -17,7 +17,7 @@
 | Moderator          | [Haste]        | [HasteSFx]        |
 | Moderator          | [Plus]         | [Pl_s]            |
 | Junior Moderator   | [Smogzz]       | [Smogzz]          |
-| Developer          | [Lapo]         | [``]              |
+| Developer          | [Lapo]         | [ShieldJava]      |
 | Builder            | [NONE]         | [NONE]            |
 | Helper             | [Cabagaba1610] | [cabagaba1610]    |
 | Helper             | [Lifelog]      | [Lifelog_]        |
