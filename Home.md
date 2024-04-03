@@ -10,7 +10,7 @@ Join us on: `play.stellaramc.net`
 | Topic                                                 | Description                                                  |
 | ----------------------------------------------------- | ------------------------------------------------------------ |
 | [Staff Team](./Staff-Team/Team-List.md)               | A list of our current Staff team & their responsibilities    |
-| [Beta Goals](./Beta-Stage-Goals/Beta-Goals.md)        | Our goals In mind for the Beta Stage                         |
+| [Discord](https://discord.gg/UGBUTx7A22)              | Our goals In mind for the Beta Stage                         |
 | [Plugins](https://github.com/CaseThePillows/Stellara-Wiki/wiki/Plugin-Links) | Plugin Links for tutorials, commands etc.                       |
 
 
