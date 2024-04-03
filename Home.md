@@ -9,7 +9,7 @@ Join us on: `play.stellaramc.net`
 
 | Topic                                                 | Description                                                  |
 | ----------------------------------------------------- | ------------------------------------------------------------ |
-| [Staff Team](./Staff-Team/Team-List.md)               | A list of our current Staff team & their responsibilities    |
+| [Staff Team](https://github.com/CaseThePillows/Stellara/wiki/Staff-Team)               | A list of our current Staff team & their responsibilities    |
 | [Discord](https://discord.gg/UGBUTx7A22)              | A link to our Discord community                         |
 | [Plugins](https://github.com/CaseThePillows/Stellara-Wiki/wiki/Plugin-Links) | Plugin Links for tutorials, commands etc.                       |
 
